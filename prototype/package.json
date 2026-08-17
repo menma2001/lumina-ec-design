@@ -1,0 +1,26 @@
+{
+  "name": "lumina-order-lab",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Lumina EC 設計検証プロトタイプ — 注文確定フローの可視化",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "node --test src/*.test.mjs",
+    "preview": "vite preview",
+    "build:standalone": "STANDALONE=true vite build"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "vite": "^5.4.11",
+    "vite-plugin-singlefile": "^2.3.3"
+  }
+}
